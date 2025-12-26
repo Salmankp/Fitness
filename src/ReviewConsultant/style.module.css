@@ -1,0 +1,134 @@
+.ReviewWrap {
+  max-width: 550px;
+  width: 100%;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: #ebebeb52;
+  opacity: 1;
+  backdrop-filter: blur(12px);
+  text-align: center;
+  z-index: 99;
+}
+.headingImg {
+  background: white;
+}
+.headingImg img {
+  max-width: 160px;
+}
+.body {
+  padding: 1rem 1rem 2rem 1rem;
+}
+.ImageWrap img {
+  max-width: 100px;
+}
+.consultantName {
+  font-size: 22px;
+  font-weight: 500;
+  padding: 0.5rem 0rem;
+}
+.text {
+  font-size: 22px;
+  font-weight: 300;
+}
+
+.stars {
+  padding: 1.3rem 0 1.5rem 0;
+}
+.inputfiled {
+  max-width: 330px;
+  width: 100%;
+  background-color: white;
+  border: 0px;
+  border-radius: 10px;
+}
+.tiptext {
+  font-size: 22px;
+  font-weight: 500;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+.tips {
+  width: 66px;
+  height: 66px;
+  background-color: white;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ef571b;
+  border-radius: 100%;
+  margin: 0px 10px;
+  cursor: pointer;
+}
+.Atips {
+  margin: 0px 10px;
+  width: 66px;
+  height: 66px;
+  background-color: #ef571b;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ef571b;
+  border-radius: 100%;
+  color: white;
+  cursor: pointer;
+}
+.tipwrap {
+  display: flex;
+  justify-content: center;
+}
+.inputfiled2 {
+  max-width: 260px;
+  width: 100%;
+  background-color: white;
+  border: 0px;
+  margin-top: 1.2rem !important;
+  border-radius: 10px;
+}
+.inputfiled fieldset {
+  border: 0px;
+}
+.inputfiled2 fieldset {
+  border: 0px;
+}
+.inputfiled input {
+  padding: 15px 12px;
+}
+.btnWrap {
+  margin-top: 3rem;
+  display: flex;
+  justify-content: center;
+}
+.Notnowbtn {
+  margin: 0px 16px;
+  background-color: white;
+  color: #ef571b;
+  width: 160px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 0px;
+  border-radius: 30px;
+  font-size: 17px;
+  outline: none;
+  cursor: pointer;
+}
+.submitbtn {
+  margin: 0px 16px;
+  background-color: #ef571b;
+  color: white;
+  width: 160px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 0px;
+  border-radius: 30px;
+  font-size: 17px;
+  outline: none;
+  cursor: pointer;
+}

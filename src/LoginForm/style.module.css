@@ -1,0 +1,144 @@
+.login_wrapper {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 500px;
+  width: 100%;
+  background: #ebebeb52;
+  opacity: 1;
+  backdrop-filter: blur(12px);
+}
+.heading {
+  background: white;
+  font-size: 1.3rem;
+  text-align: center;
+  padding: 1rem;
+  cursor: pointer;
+}
+.inputfileds {
+  max-width: 280px;
+  margin: auto;
+  padding: 2rem;
+  padding-bottom: 0rem;
+}
+.check_forget{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.label_text{
+  font-size: 12px !important;
+  left: 0 !important;
+  transform: translateX(-50%);
+  display: block;
+  font-weight: 500;
+}
+.inputfiled {
+  width: 100%;
+}
+.label {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+.fieldWrap {
+  margin-bottom: 1.5rem;
+}
+.validation_div{
+  position: absolute;
+  max-width: 250px;
+  width: 100%;
+  left: 100%;
+  top: 50%;
+  transform: translate(-40% , -130%);
+  font-size: 16px;
+  background-color: #EF571B;
+}
+.validation_div:after{
+  background-color: #EF571B;
+  position: absolute;
+  height: 25px;
+  width: 30px;
+  border-top: 0px solid black;
+  border-left: 0px solid black;
+  border-right: 0px solid black;
+  border-bottom: 0px solid black;
+  top: 8%;
+  left: -5%;
+  transform: rotate(45deg);
+  content: '';
+}
+.validation_div p{
+  padding: 1rem;
+  color: white;
+}
+.fieldWrap{
+  position: relative;
+}
+.forgot_pass {
+  font-size: 11px;
+  color: black;
+  text-decoration: auto;
+  /* margin-top: 0.5rem; */
+  display: block;
+  font-weight: 500;
+  text-align: right;
+}
+.login_btns button {
+  border-radius: 30px;
+  background-color: #ef571b;
+  color: white;
+  border: 0px;
+  padding: 0.5rem 2rem;
+  font-size: 14px;
+  cursor: pointer;
+}
+.login_btns {
+  text-align: center;
+}
+.footerwrap {
+  padding: 0rem 1rem 2rem 1rem;
+}
+.privacyText {
+  font-size: 12px;
+  text-align: center;
+}
+.privacyText a {
+  color: #ef571b;
+  text-decoration: none;
+}
+.privacyText span {
+  color: #ef571b;
+  text-decoration: none;
+  cursor: pointer;
+}
+.or {
+  text-align: center;
+  color: white;
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+.regbtn {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+.regbtn a {
+  border-radius: 30px;
+  background-color: #ef571b;
+  color: white;
+  border: 0px;
+  padding: 0.6rem 2rem;
+  font-size: 14px;
+  text-decoration: none;
+}
+.passfielswrap img {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+.passfielswrap {
+  position: relative;
+}

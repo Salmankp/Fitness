@@ -1,0 +1,45 @@
+.main {
+  max-width: 550px;
+  width: 100%;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: #ebebeb52;
+  opacity: 1;
+  backdrop-filter: blur(12px);
+  text-align: center;
+}
+.headingImg {
+  background: white;
+}
+.headingImg img {
+  max-width: 160px;
+}
+.body {
+  padding: 4rem 0rem 5.5rem 0rem;
+  text-align: center;
+}
+.checkImg img {
+  max-width: 93px;
+}
+
+.successMsg {
+  font-size: 29px;
+  font-weight: 500;
+  padding: 2.5rem 0rem 4rem 0rem;
+}
+.btnWrap button {
+  background-color: #ef571b;
+  color: white;
+  width: 210px;
+  height: 53px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 0px;
+  border-radius: 30px;
+  font-size: 17px;
+  margin: auto;
+  outline: none;
+}

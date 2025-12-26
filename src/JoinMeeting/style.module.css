@@ -1,0 +1,80 @@
+
+.wrapper2 {
+  height: 100vh;
+  background-image: url(images/shutterstock.jpg);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}
+
+.header_option{
+  display: flex;
+  justify-content: center;
+}
+
+.join_Wrap {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 550px;
+    width: 100%;
+    background: #ebebeb52;
+    opacity: 1;
+    backdrop-filter: blur(12px);
+  }
+
+.joinlogoWrap {
+    background: white;
+    text-align: center;
+    padding: 5px;
+  }
+
+.joininnerBody {
+    min-height: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background: #ebebeb52;
+    opacity: 1;
+    backdrop-filter: blur(12px);
+  }
+  .video_icon {
+    width: 112px;
+    height: 90px;
+    justify-content: center;
+    background-color: #ef571b;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    border-radius: 20px;
+  }
+  .video_icon > img{
+      height: 30px;
+  }
+  .video_icon:hover {
+    cursor: pointer;
+  }
+  .calender_icon {
+      width: 112px;
+    height: 90px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    background-color: white;
+    align-items: center;
+    border-radius: 20px;
+  }
+  .calender_icon > img{
+    height: 35px;
+}
+  .text{
+      text-align: center;
+      font-size: 16px;
+      font-weight: normal;
+  }
+  .loader{
+    color: #ef571b;
+    /* transform: translate(50% , 200%); */
+   }

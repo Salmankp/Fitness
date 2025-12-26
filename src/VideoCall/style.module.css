@@ -1,0 +1,52 @@
+@font-face {
+  font-family: 'ds-digital';
+  src: url(./TechnologyBold.ttf);
+}
+.iframHeight{
+  min-height: 100vh;
+}
+.loader{
+    position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(50% , 200%);
+ }
+ .modal_style {
+  max-width: 830px;
+  width: 100%;
+  background-color: white;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  position: absolute !important;
+  padding: 1rem;
+  margin: auto;
+}
+.modaltext {
+  text-align: center;
+}
+.modalbutton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+.modalbutton > button {
+  width: 160px;
+  height: 40px;
+  background-color: #ef571b;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.modalback > h3 {
+  color: grey;
+  cursor: pointer;
+}
+.warning_div {
+  text-align: center;
+}

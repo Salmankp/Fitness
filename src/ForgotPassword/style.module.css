@@ -1,0 +1,98 @@
+.login_wrapper {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 500px;
+  width: 100%;
+  background: #ebebeb52;
+  opacity: 1;
+  backdrop-filter: blur(12px);
+}
+.heading {
+  background: white;
+  font-size: 1.5rem;
+  text-align: center;
+  padding: 1rem;
+  cursor: pointer;
+}
+.inputfileds {
+  max-width: 280px;
+  margin: auto;
+  padding: 2rem;
+  padding-bottom: 0rem;
+}
+.inputfiled {
+  width: 100%;
+  top: 10px;
+}
+.label {
+  font-size: 16px;
+  /* margin-bottom: 5px; */
+  font-weight: 500;
+}
+.fieldWrap {
+  margin-bottom: 1.5rem;
+}
+.validation_div{
+  position: absolute;
+  max-width: 250px;
+  width: 100%;
+  left: 100%;
+  top: 50%;
+  transform: translate(0% , -50%);
+  font-size: 16px;
+  background-color: #EF571B;
+}
+.validation_div:after{
+  background-color: #EF571B;
+  position: absolute;
+  height: 30px;
+  width: 30px;
+  border-top: 0px solid black;
+  border-left: 0px solid black;
+  border-right: 0px solid black;
+  border-bottom: 0px solid black;
+  top: 5%;
+  left: -5%;
+  transform: rotate(45deg);
+  content: '';
+}
+.validation_div p{
+  padding: 1rem;
+  color: white;
+}
+.fieldWrap{
+  position: relative;
+}
+.login_btns button {
+  border-radius: 30px;
+  background-color: #ef571b;
+  color: white;
+  border: 0px;
+  padding: 0.5rem 2rem;
+  font-size: 14px;
+  cursor: pointer;
+}
+.btn_wrap{
+  margin-top: 1rem;
+}
+.login_btns {
+  text-align: center;
+  padding: 0.6rem 2rem;
+  font-size: 14px;
+
+}
+.regbtn {
+  text-align: center;
+  margin-top: 1rem;
+}
+.regbtn a {
+  border-radius: 30px;
+  background-color: #ef571b;
+  color: white;
+  border: 0px;
+  padding: 0.6rem 2rem;
+  font-size: 14px;
+  text-decoration: none;
+}

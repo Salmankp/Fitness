@@ -1,0 +1,201 @@
+@font-face {
+  font-family: 'ds-digital';
+  src: url(./TechnologyBold.ttf);
+}
+.header{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 800px;
+  width: 100%;
+}
+.leftwrap{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  max-width: 800px;
+  width: 100%;
+}
+.MeetWrap {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 820px;
+  width: 100%;
+  background: #ebebeb52;
+  opacity: 1;
+  backdrop-filter: blur(12px);
+}
+.logoWrap {
+  background: white;
+  text-align: center;
+  padding: 5px;
+}
+.header_option{
+  display: flex;
+  justify-content: center;
+}
+.option1{
+  border: 1px solid gray;
+  padding: 1.5rem;
+  width: 100px;
+  border-top-left-radius: 50% ;
+  border-bottom-left-radius: 50% ;
+  color: #ef571b;
+}
+.option2{
+  border: 1px solid gray  ;
+  padding: 1.5rem;
+  width: 100px;
+  border-top-right-radius: 50% ;
+  border-bottom-right-radius: 50% ;
+  color: #ef571b;
+}
+
+.option1:hover{
+  background-color: #ef571b;
+  color: white;
+  border: none;
+}
+.option2:hover{
+   background-color: #ef571b;
+   color: white;
+   border: none;
+}
+.buttonContainer {
+  display: flex;
+  justify-content: center;
+}
+.meetingButtons{
+  padding: 0.5rem 0rem;
+  max-width: 400px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.meetingButtons button{
+  padding: 0.5rem 1rem;
+  max-width:200px;
+  width: 100%;
+  border: none;
+}
+.meetingButtons button:hover{
+  background-color: #e46a3a;
+  color: white;
+}
+.schedual {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1rem;
+}
+.calendarLogo {
+  max-width: 20px;
+margin-left: 15px;
+}
+.txt {
+  font-size: 14px;
+  font-weight: 500;
+  width: 200px;
+}
+.timeWrap {
+  color: #606469;
+  text-align: center;
+  visibility: visible;
+  width: 70px;
+}
+.timeForamt {
+  font-family: 'ds-digital';
+  font-size: 1rem;
+}
+.time {
+  font-family: 'ds-digital';
+  font-size: 1.5rem;
+  width: 100%;
+}
+.join {
+  margin-right: 0.5rem;
+  background-color: #ef571b;
+  border-radius: 6px;
+  padding: 4px 12px;
+  color: white;
+  font-size: 12px;
+  text-decoration: none;
+  visibility: visible;
+  border: none !important ;
+
+}
+
+.fixed_join {
+  visibility: visible !important;
+}
+
+.time_wrap_hide {
+  visibility: hidden !important;
+}
+
+.join_wrap{
+  border: 1px solid black;
+  width: 100px;
+
+}
+.innerBody {
+
+  height: 350px;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+.schedual:hover .join {
+  visibility: visible !important;
+}
+.schedual:hover {
+  background: #ef571b66 ;
+}
+.loader{
+ left: 50%;
+ top: 50%;
+ transform: translate(50% , 200%);
+}
+
+.noDataFound {
+  text-align: center;
+  vertical-align: middle;
+  line-height: 250px;
+}
+.table{
+  width: 100%;
+}
+.table td{
+  text-align: center;
+}
+.table tr:hover{
+ background-color: #ef571b66;
+cursor: pointer;
+}
+
+.table tr:nth-child(1):hover{
+  background-color: inherit  !important;
+  cursor: text;
+
+  }
+.joincol{
+  width: 80px;
+}
+.textcol{
+  display: flex;
+  justify-content: center;
+}
+.row2{
+  border: 1px solid black !important;
+  padding: 1rem 0rem;
+}
+.table th{
+  font-size: large;
+}
+.activeMeetingButtons{
+  background-color: #e46a3a;
+  color: white;
+  border: none;
+
+}
